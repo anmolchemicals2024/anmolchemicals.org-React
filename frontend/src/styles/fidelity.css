@@ -1,0 +1,130 @@
+.route-index .tab-img-wrapper::after {
+  content: none;
+}
+
+/* The source theme keeps the home awards slider compact and places its dots
+   inside the left edge of the dark panel. */
+.pbmit-element-miconheading-style-1 .react-source-slider > .swiper-pagination {
+  position: absolute;
+  top: 70px;
+  left: 10px;
+  right: auto;
+  bottom: auto;
+  width: auto;
+  margin: 0;
+  text-align: left;
+  z-index: 6;
+}
+.pbmit-element-miconheading-style-1 .react-source-slider .swiper-pagination-bullet {
+  display: block;
+  margin: 18px 0 !important;
+}
+@media (max-width: 767px) {
+  .pbmit-element-miconheading-style-1 {
+    width: min(435px, calc(100vw - 24px));
+    margin-right: 10px;
+  }
+  .pbmit-element-miconheading-style-1 .pbmit-ihbox-style-1 {
+    padding: 20px 20px 20px 42px;
+  }
+  .pbmit-element-miconheading-style-1 .pbmit-ihbox-icon-wrapper {
+    font-size: 42px;
+    line-height: 42px;
+  }
+  .pbmit-element-miconheading-style-1 .pbmit-element-title {
+    font-size: 20px;
+    line-height: 21px;
+  }
+  .pbmit-element-miconheading-style-1 .react-source-slider > .swiper-pagination {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .pbmit-element-miconheading-style-1 .react-source-slider .swiper-pagination-bullet {
+    margin: 9px 0 !important;
+  }
+}
+.site-footer .widget a.btn-arrow {
+  color: var(--pbmit-global-color);
+}
+.site-footer .widget a.btn-arrow:hover {
+  color: var(--pbmit-white-color);
+}
+.vision-card .rich-text {
+  white-space: pre-line;
+}
+.vision-blue .rich-text {
+  color: #fff;
+}
+.contact-ihbox a {
+  color: #fff;
+}
+.career-actions button.apply_btn {
+  border: 0;
+  font: inherit;
+}
+.modal .rich-text > p:last-child {
+  margin-bottom: 0;
+}
+.pro-detail {
+  display: block;
+}
+.error-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px 6%;
+  background-size: cover;
+  background-position: center right;
+}
+.error-content {
+  width: 56%;
+  min-width: 300px;
+  text-align: center;
+}
+.error-content h1 {
+  font-size: 120px;
+  color: #284a8a;
+  margin: 0;
+  line-height: 1;
+}
+.error-content h2 {
+  font-size: 42px;
+  color: #1a2040;
+  margin: 10px 0 20px;
+}
+.error-content p {
+  color: #666;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0;
+}
+.error-content a {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 50px;
+  background: #284a8a;
+  color: #fff;
+  border-radius: 50px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.error-content a:hover {
+  background: #0d3b7a;
+}
+@media (max-width: 1024px) {
+  .error-container {
+    justify-content: center;
+    padding: 20px;
+    background-image: none !important;
+  }
+  .error-content {
+    width: 100%;
+  }
+  .error-content h1 {
+    font-size: 110px;
+  }
+  .error-content h2 {
+    font-size: 38px;
+  }
+}

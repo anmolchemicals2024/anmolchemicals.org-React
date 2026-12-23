@@ -1,0 +1,958 @@
+/* about-us.php */
+
+.route-about-us .pbmit-slider-area {
+  display: none;
+}
+
+.route-about-us .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+/* ---------- Vision cards (icon overlapping the card edge) ---------- */
+.route-about-us .vision-section {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.route-about-us .vision-main-title {
+  text-align: center;
+  font-size: 51px;
+  line-height: 51px;
+  color: black;
+  margin-bottom: 30px;
+}
+
+.route-about-us .vision-row {
+  --bs-gutter-y: 70px;
+}
+
+.route-about-us .vision-card {
+  position: relative;
+  height: 100%;
+  padding: 65px 30px 35px;
+  text-align: center;
+  background: #fff;
+  border-bottom: 4px solid #279eff;
+  border-radius: 0 0 50px 0;
+  box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.06);
+}
+
+.route-about-us .vision-card-icon {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  margin-left: -50px;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 3px solid #279eff;
+  border-radius: 50%;
+}
+
+.route-about-us .vision-card-icon img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.route-about-us .vision-card h4 {
+  font-size: 32px;
+  line-height: 34px;
+  margin-bottom: 12px;
+}
+
+.route-about-us .vision-card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+@media (max-width: 767px) {
+  .route-about-us .vision-main-title {
+    font-size: 38px;
+    line-height: 40px;
+    margin-bottom: 55px;
+  }
+}
+/* alternate colors: 1st blue, 2nd gray, 3rd blue ... */
+.route-about-us .vision-card.vision-blue {
+  background: #279eff;
+  border-bottom-color: #fff;
+}
+
+.route-about-us .vision-card.vision-blue h4,
+.route-about-us .vision-card.vision-blue p {
+  color: #fff;
+}
+
+.route-about-us .vision-card.vision-gray {
+  background: #e9e9e9;
+}
+
+.route-about-us .vision-card.vision-gray h4 {
+  color: #111010;
+}
+
+.route-about-us .vision-card.vision-gray p {
+  color: #666;
+}
+/* vision slider */
+.route-about-us .vision-swiper {
+  padding: 60px 10px 50px; /* top space so the overlapping icon is not clipped */
+}
+.route-about-us .vision-swiper .swiper-slide {
+  height: auto;
+}
+.route-about-us .vision-swiper .vision-card {
+  height: 100%;
+}
+.route-about-us .vision-pagination.swiper-pagination {
+  position: static;
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* all-products.php */
+
+.route-all-products .pbmit-slider-area {
+  display: none;
+}
+
+.route-all-products .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+/* blog-home.php */
+
+.route-blog-home .pbmit-slider-area {
+  display: none;
+}
+.route-blog-home .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+.route-blog-home .blog-title {
+  margin-top: 50px;
+  border-bottom: 1px dotted #ddd;
+}
+
+.route-blog-home .blog-card {
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 20px 0;
+  height: calc(100% - 40px);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease;
+}
+.route-blog-home .blog-card:hover {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+.route-blog-home .blog-card-link {
+  display: block;
+  flex: 1;
+}
+.route-blog-home .blog-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 400 / 267;
+  object-fit: contain;
+  margin-top: 10px;
+}
+.route-blog-home .blog-card h2 {
+  font-size: 18px;
+  line-height: 23px;
+  margin-top: 10px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.route-blog-home .blog-card .post-info {
+  font-size: 14px;
+  color: #999;
+  margin: 10px 0;
+}
+.route-blog-home .blog-social a {
+  color: #000;
+  margin-right: 10px;
+}
+
+.route-blog-home .load-more-wrap {
+  text-align: center;
+  margin: 10px 0 40px;
+}
+
+/* blog-view-page.php */
+
+.route-blog-view-page .pbmit-slider-area {
+  display: none;
+}
+.route-blog-view-page .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+.route-blog-view-page .blog-detailed-wrapper {
+  box-shadow: rgba(99, 99, 99, 0.2) 0 2px 8px 0;
+  padding: 36px;
+  margin-bottom: 40px;
+}
+.route-blog-view-page .blog-main-image {
+  display: block;
+  max-width: 100%;
+  max-height: 400px;
+  height: auto;
+  margin-bottom: 20px;
+  margin: auto;
+}
+.route-blog-view-page .blog-view-title {
+  font-size: 23px;
+  border-bottom: 1px solid #e9e5e5;
+  padding-bottom: 10px;
+}
+
+.route-blog-view-page .blog-content.ql-snow .ql-editor {
+  padding: 0;
+  height: auto;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  font-family: inherit;
+  white-space: normal;
+}
+.route-blog-view-page .blog-content.ql-snow {
+  font-family: inherit;
+  font-size: inherit;
+}
+.route-blog-view-page .blog-content .ql-editor h2 {
+  font-size: 22px;
+  line-height: 1.3;
+  margin: 18px 0 10px;
+}
+.route-blog-view-page .blog-content .ql-editor h3 {
+  font-size: 20px;
+  line-height: 1.3;
+  margin: 16px 0 8px;
+}
+.route-blog-view-page .blog-content .ql-editor h4 {
+  font-size: 18px;
+  line-height: 1.3;
+  margin: 14px 0 8px;
+}
+.route-blog-view-page .blog-content .ql-editor h5,
+.route-blog-view-page .blog-content .ql-editor h6 {
+  font-size: 16px;
+  line-height: 1.3;
+  margin: 12px 0 6px;
+}
+.route-blog-view-page .blog-content .ql-editor img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 400 / 267;
+  object-fit: contain;
+}
+.route-blog-view-page .blog-content .ql-editor p {
+  margin: 0 0 14px;
+  line-height: 1.8;
+}
+.route-blog-view-page .blog-content .ql-editor ol,
+.route-blog-view-page .blog-content .ql-editor ul {
+  margin: 0 0 14px;
+}
+.route-blog-view-page .blog-content .ql-editor li {
+  line-height: 1.8;
+  margin-bottom: 6px;
+}
+.route-blog-view-page .blog-content .ql-editor > :first-child {
+  margin-top: 0;
+}
+.route-blog-view-page .blog-content .ql-editor > :last-child {
+  margin-bottom: 0;
+}
+.route-blog-view-page .blog-content .ql-editor a {
+  color: #000;
+  text-decoration: none;
+}
+.route-blog-view-page .blog-content .ql-editor a:hover,
+.route-blog-view-page .blog-content .ql-editor a:visited,
+.route-blog-view-page .blog-content .ql-editor a:active {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.route-blog-view-page .blog-social a {
+  color: #000;
+  margin-right: 10px;
+}
+
+@media (max-width: 575px) {
+  .route-blog-view-page .blog-detailed-wrapper {
+    padding: 18px;
+  }
+}
+
+/* image left / right with text beside it */
+.route-blog-view-page .blog-content {
+  display: flow-root;
+}
+
+.route-blog-view-page .blog-content .ql-editor img.img-left,
+.route-blog-view-page .blog-content .ql-editor img.img-right {
+  max-width: 45%;
+  clear: both;
+}
+.route-blog-view-page .blog-content .ql-editor img.img-left {
+  float: left;
+  margin: 0 24px 14px 0;
+}
+.route-blog-view-page .blog-content .ql-editor img.img-right {
+  float: right;
+  margin: 0 0 14px 24px;
+}
+
+.route-blog-view-page .blog-content .ql-editor ol,
+.route-blog-view-page .blog-content .ql-editor ul {
+  display: flow-root;
+}
+
+.route-blog-view-page .blog-content .ql-editor ol + p,
+.route-blog-view-page .blog-content .ql-editor ul + p,
+.route-blog-view-page .blog-content .ql-editor h2,
+.route-blog-view-page .blog-content .ql-editor h3,
+.route-blog-view-page .blog-content .ql-editor h4,
+.route-blog-view-page .blog-content .ql-editor h5,
+.route-blog-view-page .blog-content .ql-editor h6 {
+  clear: both;
+}
+
+@media (max-width: 767px) {
+  .route-blog-view-page .blog-content .ql-editor img.img-left,
+  .route-blog-view-page .blog-content .ql-editor img.img-right {
+    float: none;
+    display: block;
+    max-width: 100%;
+    margin: 0 auto 14px;
+  }
+}
+
+/* career.php */
+
+.route-career .pbmit-slider-area {
+  display: none;
+}
+
+.route-career .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+/* heading above the form: the sticky header must not cover it after a jump */
+.route-career .career-apply-heading {
+  margin-bottom: 30px;
+  scroll-margin-top: 110px;
+}
+
+/* application form */
+.route-career .career-form .field-error {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.route-career .career-form .field-error:empty {
+  display: none;
+}
+
+.route-career .career-form .form-hint {
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.route-career .career-form .career-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* full job description popup (the theme resets list styles and heading sizes) */
+.route-career .job-description {
+  text-align: left;
+}
+
+.route-career #jobModal .job-description h2 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+  margin: 1rem 0 0.75rem;
+}
+.route-career #jobModal .job-description h3 {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  margin: 1.5rem 0 0.75rem;
+}
+.route-career #jobModal .job-description h4 {
+  font-size: 1.6rem;
+  line-height: 1.25;
+  margin: 1.25rem 0 0.6rem;
+}
+.route-career #jobModal .job-description h5 {
+  font-size: 1.35rem;
+  line-height: 1.25;
+  margin: 1rem 0 0.5rem;
+}
+.route-career #jobModal .job-description h6 {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  margin: 1rem 0 0.5rem;
+}
+
+.route-career .job-description p {
+  margin-bottom: 0.75rem;
+}
+
+.route-career .job-description ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.route-career .job-description ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.route-career .job-description li {
+  margin-bottom: 0.35rem;
+}
+
+.route-career .career-form .is-invalid {
+  border-color: #dc3545;
+}
+
+.route-career .career-form .alert {
+  margin-top: 15px;
+}
+
+/* category.php */
+
+.route-category .pbmit-slider-area {
+  display: none;
+}
+
+.route-category .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+/* contact-us.php */
+
+.route-contact-us .pbmit-slider-area {
+  display: none;
+}
+
+.route-contact-us .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+/* enquiry form */
+.route-contact-us .contact-enquiry-form .field-error {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.route-contact-us .contact-enquiry-form .field-error:empty {
+  display: none;
+}
+
+.route-contact-us .contact-enquiry-form .is-invalid {
+  border-color: #dc3545;
+}
+
+.route-contact-us .contact-enquiry-form .alert {
+  margin-top: 15px;
+}
+
+.route-contact-us .contact-enquiry-form .contact-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.route-contact-us .pbmit-heading-subheading {
+  margin-bottom: 20px !important;
+}
+/* reCAPTCHA is always 304x78px. We scale it from its top-left corner. */
+.route-contact-us .contact-enquiry-form #contact-recaptcha {
+  transform-origin: 0 0;
+  max-width: 100%;
+  margin-bottom: 15px;
+}
+
+/* dmf.php */
+
+.route-dmf .pbmit-slider-area {
+  display: none;
+}
+
+.route-dmf .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+/* ---------- DMF tables ---------- */
+.route-dmf .dmf-section-wrap {
+  padding-top: 60px;
+  padding-bottom: 80px;
+}
+
+.route-dmf .dmf-block {
+  margin-bottom: 60px;
+  scroll-margin-top: 120px;
+}
+
+.route-dmf .dmf-block:last-child {
+  margin-bottom: 0;
+}
+
+.route-dmf .dmf-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.route-dmf .dmf-title h2 {
+  display: inline-block;
+  position: relative;
+  margin: 0;
+  padding-bottom: 12px;
+  font-size: 40px;
+  line-height: 44px;
+  color: #279eff;
+}
+
+.route-dmf .dmf-title h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 70%;
+  height: 5px;
+  margin-left: -35%;
+  border-radius: 3px;
+  background: #279eff;
+}
+
+.route-dmf .dmf-desc {
+  max-width: 900px;
+  margin: 0 auto 25px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.route-dmf .dmf-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.route-dmf .dmf-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  background: #fff;
+  border: 2px solid #111;
+}
+
+.route-dmf .dmf-table th,
+.route-dmf .dmf-table td {
+  padding: 14px 18px;
+  border: 1px solid #111;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #111;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.route-dmf .dmf-table thead th {
+  background: #f1f1f1;
+  font-weight: 700;
+}
+
+.route-dmf .dmf-table tbody tr:hover td {
+  background: #eaf5ff;
+}
+
+.route-dmf .dmf-empty {
+  padding: 60px 0;
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+}
+
+@media (max-width: 767px) {
+  .route-dmf .dmf-section-wrap {
+    padding-top: 40px;
+    padding-bottom: 50px;
+  }
+
+  .route-dmf .dmf-title h2 {
+    font-size: 30px;
+    line-height: 34px;
+  }
+
+  .route-dmf .dmf-table th,
+  .route-dmf .dmf-table td {
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+}
+
+/* exhibitionevents.php */
+
+.route-exhibitionevents .pbmit-slider-area {
+  display: none;
+}
+.route-exhibitionevents #wrapper {
+  width: 300px;
+  margin: 50px auto;
+}
+.route-exhibitionevents a.slide {
+  width: 125px;
+  height: 125px;
+}
+.route-exhibitionevents .bx-wrapper .bx-prev {
+  left: calc(50% - 16px) !important;
+  top: -2em !important;
+  -webkit-transform: rotate(90deg);
+  transform: rotate(90deg);
+}
+.route-exhibitionevents .bx-wrapper .bx-next {
+  right: calc(50% - 16px) !important;
+  top: calc(100% + 2em) !important;
+  -webkit-transform: rotate(90deg);
+  transform: rotate(90deg);
+}
+.route-exhibitionevents .col-md-4 img {
+  width: 100%;
+  height: 250px;
+}
+.route-exhibitionevents img.img-fluid.rounded.aos-init.aos-animate {
+  padding: 10px;
+  border-radius: 27px;
+  border-radius: 27px !important;
+}
+.route-exhibitionevents .header-style-1 .pbmit-social-links {
+  display: none;
+}
+@media (max-width: 768px) {
+  .route-exhibitionevents .col-md-4 img {
+    width: 100%;
+    height: 150px !important;
+  }
+}
+
+/* index.php */
+
+.route-index #wrapper {
+  width: 100%;
+  margin: 22px auto;
+}
+
+.route-index .bxslider a {
+  cursor: grab;
+}
+
+.route-index a.slide {
+  display: block;
+  height: auto;
+}
+
+.route-index .bx-wrapper img,
+.route-index .bxslider a.slide img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+}
+
+/* smaller arrows so they don't cover the banner on mobile */
+@media (max-width: 768px) {
+  .route-index .bx-wrapper .bx-controls-direction a {
+    width: 28px;
+    height: 28px;
+    margin-top: -14px;
+  }
+}
+.route-index ul.list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.route-index ul.list li {
+  width: 25%;
+  font-size: 13px;
+  position: relative;
+  display: none;
+  padding: 0px 12px;
+  box-sizing: border-box;
+}
+
+.route-index ul.list li:before {
+  content: "\f105";
+  position: absolute;
+  left: 0;
+  font-family: "FontAwesome";
+  color: #03a9f4;
+  font-weight: bold;
+}
+
+.route-index ul.list li a {
+  text-decoration: none;
+}
+
+.route-index .keywordlist > button {
+  display: block;
+  margin: 10px 0;
+}
+
+.route-index .section-title h2,
+.route-index .section-title-w h2,
+.route-index .section-title-l h2 {
+  position: relative;
+  color: #03a9f4;
+  line-height: 1.2;
+  margin-bottom: 1rem !important;
+}
+
+.route-index .keywordlist {
+  border: 2px dotted #03a9f4;
+  padding: 50px;
+}
+
+.route-index .cert-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 2.5; /* match your frame image ratio */
+  background: url("../../public/assets/images/certi-logo/cert-frame.webp")
+    center / 100% 100% no-repeat;
+}
+
+.route-index .cert-frame img {
+  position: absolute;
+  inset: 0; /* top/right/bottom/left = 0 */
+  margin: auto; /* centers it both ways */
+  height: 65% !important; /* controls the CERTIFICATE size */
+  width: auto !important;
+  max-width: 70% !important;
+  aspect-ratio: 1 / 1; /* your 300x300 images */
+  object-fit: contain;
+  /* transform: none !important;     stops theme hover/zoom from moving it */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .route-index ul.list li {
+    width: 50%;
+  }
+}
+
+@media (max-width: 480px) {
+  .route-index ul.list li {
+    width: 100%;
+  }
+}
+
+.route-index .home-enquiry-form .field-error {
+  color: #ff9a9a;
+  font-size: 13px;
+  margin-top: 4px;
+}
+.route-index .home-enquiry-form .field-error:empty {
+  display: none;
+}
+.route-index .home-enquiry-form .is-invalid {
+  border-color: #dc3545;
+}
+.route-index .home-enquiry-form .alert {
+  margin-top: 15px;
+}
+.route-index .home-enquiry-form .contact-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Vertical event banners: keep neighboring banners visible and soften them. */
+.route-index .event-banner-slider {
+  position: relative;
+  width: 100%;
+  height: clamp(480px, 62vw, 820px);
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 4px;
+  border: 1px solid #e2e2e2;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 12%);
+}
+.route-index .event-banner-window {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-x;
+}
+.route-index .event-banner-window:active {
+  cursor: grabbing;
+}
+.route-index .event-banner-track {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: calc(100% * var(--event-track-count) / 3);
+  transform: translateY(
+    calc(-1 * var(--event-position) * 100% / var(--event-track-count))
+  );
+}
+.route-index .event-banner-track.is-animated {
+  transition: transform 650ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.route-index .event-banner-slide {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: calc(100% / var(--event-track-count));
+  padding: 3px 0;
+}
+.route-index .event-banner-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: blur(3px) brightness(0.9);
+  transform: scale(0.94);
+  transition: filter 500ms ease, transform 500ms ease;
+}
+.route-index .event-banner-slide.is-focused img {
+  filter: none;
+  transform: scale(1);
+}
+.route-index .event-banner-controls {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  z-index: 2;
+  pointer-events: none;
+  padding: 0 8px;
+}
+.route-index .event-banner-controls button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid rgb(255 255 255 / 75%);
+  border-radius: 50%;
+  background: rgb(0 0 0 / 48%);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+.route-index .event-banner-controls button:hover,
+.route-index .event-banner-controls button:focus-visible {
+  background: #03a9f4;
+  transform: scale(1.08);
+}
+@media (max-width: 767px) {
+  .route-index .event-banner-slider {
+    height: clamp(260px, 72vw, 360px);
+    padding: 4px;
+  }
+  .route-index .event-banner-controls {
+    padding: 0 2px;
+  }
+  .route-index .event-banner-controls button {
+    width: 30px;
+    height: 30px;
+    font-size: 17px;
+  }
+}
+
+/* Event popup: larger on desktop, fits the screen on mobile */
+.route-index .event-popup-dialog {
+  max-width: 1100px;
+  width: 95%;
+}
+.route-index #eventModal .modal-content img {
+  width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+@media (max-width: 425px) {
+  .route-index .page-content {
+    margin: 12px 0px !important;
+  }
+}
+/* reCAPTCHA is always 304x78px. We scale it from its top-left corner. */
+.route-index .home-enquiry-form #home-recaptcha {
+  transform-origin: 0 0;
+  max-width: 100%;
+  margin-bottom: 15px;
+}
+
+/* mission_vision.php */
+
+.route-mission_vision .pbmit-slider-area {
+  display: none;
+}
+
+.route-mission_vision .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+/* product-detail.php */
+
+.route-product-detail .pbmit-slider-area {
+  display: none;
+}
+
+.route-product-detail .header-style-1 .pbmit-social-links {
+  display: none;
+}
+
+/* subcategory.php */
+
+.route-subcategory .pbmit-slider-area {
+  display: none;
+}
+
+.route-subcategory .header-style-1 .pbmit-social-links {
+  display: none;
+}

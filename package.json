@@ -1,0 +1,12 @@
+{
+  "name": "anmol-react-node", "private": true, "type": "module",
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:backend": "npm run dev -w backend", "dev:frontend": "npm run dev -w frontend",
+    "build": "npm run build -w frontend", "start": "npm start -w backend",
+    "test": "npm test -w backend", "check:db": "npm run check:db -w backend"
+  },
+  "devDependencies": {"concurrently": "^9.2.1"},
+  "engines": {"node": ">=22.12"}
+}

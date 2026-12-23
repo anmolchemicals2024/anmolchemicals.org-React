@@ -1,0 +1,231 @@
+/* React-only behavior. The source theme and page styles own the appearance. */
+.preserve-lines {
+  white-space: pre-line;
+}
+.field-error {
+  display: block;
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 4px;
+}
+.field-error:empty {
+  display: none;
+}
+.anmol-form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.anmol-form label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+.anmol-form button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.form-message {
+  padding: 15px;
+  margin-top: 15px;
+}
+.form-message.success {
+  color: #155724;
+  background: #d4edda;
+}
+.form-message.error {
+  color: #721c24;
+  background: #f8d7da;
+}
+.rich-text img {
+  max-width: 100%;
+  height: auto;
+}
+.rich-text {
+  overflow-wrap: anywhere;
+}
+.rich-text .ql-align-center {
+  text-align: center;
+}
+.rich-text .ql-align-right {
+  text-align: right;
+}
+.rich-text .ql-align-justify {
+  text-align: justify;
+}
+.rich-text .ql-indent-1 {
+  padding-left: 3em;
+}
+.rich-text .ql-indent-2 {
+  padding-left: 6em;
+}
+.rich-text .ql-indent-3 {
+  padding-left: 9em;
+}
+.rich-text .ql-size-small {
+  font-size: 0.75em;
+}
+.rich-text .ql-size-large {
+  font-size: 1.5em;
+}
+.rich-text .ql-size-huge {
+  font-size: 2.5em;
+}
+.modal {
+  z-index: 1055;
+}
+.modal-backdrop {
+  z-index: 1050;
+}
+.modal:focus {
+  outline: none;
+}
+.modal-dialog {
+  pointer-events: auto;
+}
+.navbar-toggler,
+.closepanel {
+  border: 0;
+  background: none;
+}
+.dropdown-btn {
+  display: none;
+}
+.main-menu .navigation > li:focus-within > ul {
+  height: auto;
+  overflow: visible;
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+.react-source-slider {
+  overflow: hidden;
+}
+.react-source-slider > .swiper-wrapper {
+  display: flex;
+  gap: var(--slider-gap);
+  transform: translate3d(
+    calc(
+      -1 * var(--slider-index) * (100% + var(--slider-gap)) /
+        var(--slider-columns)
+    ),
+    0,
+    0
+  );
+  transition: transform 0.3s ease;
+}
+.react-source-slider > .swiper-wrapper > .swiper-slide {
+  flex: 0 0
+    calc(
+      (100% - (var(--slider-columns) - 1) * var(--slider-gap)) /
+        var(--slider-columns)
+    );
+  width: calc(
+    (100% - (var(--slider-columns) - 1) * var(--slider-gap)) /
+      var(--slider-columns)
+  );
+  height: auto;
+}
+.react-source-slider > .swiper-pagination {
+  position: relative;
+  margin-top: 30px;
+  bottom: auto;
+}
+.react-source-slider .swiper-pagination-bullet {
+  cursor: pointer;
+}
+.gallery-trigger {
+  display: block;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  width: 100%;
+  text-align: inherit;
+}
+.lightbox-image {
+  display: block;
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  margin: auto;
+}
+.gallery-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+.product-search input {
+  width: 100%;
+}
+.search-result {
+  display: block;
+  padding: 10px 15px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  color: #111;
+}
+.search-result:hover {
+  background: #f5f5f5;
+}
+.product-search button.search-result {
+  width: 100%;
+  text-align: left;
+  border: 0;
+}
+.keywordlist .list {
+  overflow: visible;
+}
+.keywordlist.is-expanded .list {
+  max-height: none;
+}
+.source-section-anchor {
+  scroll-margin-top: 100px;
+}
+@media (max-width: 1199px) {
+  .source-columns-3 {
+    --slider-columns: 2 !important;
+  }
+  .source-columns-4 {
+    --slider-columns: 3 !important;
+  }
+  .source-columns-1 {
+    --slider-columns: 1 !important;
+  }
+  .dropdown-btn {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 10px;
+    border: 0;
+    background: none;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+  }
+  .main-menu .navigation > li.dropdown > ul.open {
+    height: auto;
+    overflow: visible;
+  }
+}
+@media (max-width: 991px) {
+  .source-columns-4 {
+    --slider-columns: 2 !important;
+  }
+}
+@media (max-width: 575px) {
+  .react-source-slider {
+    --slider-columns: 1 !important;
+  }
+}

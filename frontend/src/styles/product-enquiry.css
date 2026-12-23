@@ -1,0 +1,196 @@
+.pe-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 30px 15px;
+  overflow-y: auto;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.pe-overlay.pe-open {
+  display: flex;
+}
+
+.pe-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  margin: auto;
+  padding: 35px 30px 30px;
+  background: #fff;
+  border-bottom: 4px solid #279eff;
+  border-radius: 0 0 40px 0;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.pe-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  border: 0;
+  background: transparent;
+  font-size: 30px;
+  line-height: 1;
+  color: #333;
+  cursor: pointer;
+}
+
+.pe-close:hover {
+  color: #279eff;
+}
+
+.pe-title {
+  margin: 0 0 6px;
+  font-size: 30px;
+  line-height: 34px;
+  color: #111;
+}
+
+.pe-sub {
+  margin: 0 0 20px;
+  color: #666;
+}
+
+.pe-form .form-control {
+  margin-bottom: 4px;
+}
+
+.pe-form .row > div {
+  margin-bottom: 14px;
+}
+
+.pe-form .field-error {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.pe-form .field-error:empty {
+  display: none;
+}
+
+.pe-form .is-invalid {
+  border-color: #dc3545;
+}
+
+.pe-form .alert {
+  margin: 10px 0 0;
+}
+
+.pe-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+body.pe-lock {
+  overflow: hidden;
+}
+
+/* product search */
+.pe-search {
+  position: relative;
+}
+
+.pe-search .form-control {
+  padding-right: 38px;
+}
+
+.pe-clear {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  background: transparent;
+  font-size: 22px;
+  line-height: 1;
+  color: #888;
+  cursor: pointer;
+}
+
+.pe-clear:hover {
+  color: #dc3545;
+}
+
+.pe-list {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  z-index: 5;
+  display: none;
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  max-height: 260px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #279eff;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.pe-list.pe-show {
+  display: block;
+}
+
+.pe-list li {
+  padding: 9px 14px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #111;
+  cursor: pointer;
+}
+
+.pe-list li.pe-active,
+.pe-list li:hover {
+  background: #eaf5ff;
+}
+
+.pe-list li.pe-note {
+  color: #777;
+  cursor: default;
+  background: #fff;
+}
+
+.pe-hint {
+  margin-top: 3px;
+  font-size: 12px;
+  color: #777;
+}
+
+@media (max-width: 575px) {
+  .pe-dialog {
+    padding: 30px 18px 22px;
+  }
+
+  .pe-title {
+    font-size: 24px;
+    line-height: 28px;
+  }
+}
+
+#pe-recaptcha {
+  transform-origin: 0 0; /* scale from the top-left corner */
+}
+
+@media (max-width: 575px) {
+  .pe-overlay {
+    padding: 12px 10px;
+  }
+  .pe-dialog {
+    padding: 28px 12px 20px;
+  }
+  .pe-form .row > div {
+    margin-bottom: 10px;
+  }
+}

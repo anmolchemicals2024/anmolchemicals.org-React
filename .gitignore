@@ -1,0 +1,8 @@
+node_modules/
+frontend/dist/
+**/.env
+**/.env.example
+backend/private/
+*.log
+.npm-cache/
+docs/
